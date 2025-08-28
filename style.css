@@ -1,0 +1,28 @@
+.display{
+    background-image: url(/img/bkg\ img.PNG);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 500px;
+    opacity: 0.8;
+}
+.opacity{
+    background-color: blue;
+  
+}
+
+.circle{
+    background-color: blue;
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.compass{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
